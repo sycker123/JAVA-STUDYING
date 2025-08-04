@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table,
+        th,
+        td {
+            border:1px solid black;
+            border-collapse: collapse; /* 테이블 선들 딱 붙여서 하나처럼 보여줘 */
+        }
+    </style>
+</head>
+                                                    <!--form 태그 =
+                                                "사용자 입력 받아서 보내는 박스"-->
+                                                        <!--input: 사용자한테 입력받음
+
+                                                        button: 누르면 전송
+
+                                                                form: 입력들을 묶는 틀-->
+<body>
+    
+    <h1>나의 점심 취향 설문조사</h1>
+
+    <form>
+
+        이름: <input type="text">
+        <br><br>
+
+        <fieldset>
+    <legend>학년 선택</legend>
+
+    <table> <!-- 표 시작 -->
+        <tr> <!-- 한 줄 (row) -->
+            <th>번호</th> <!-- 칸 하나 (cell) -->
+            <th>학년</th>
+            <th>선택</th>
+        </tr> <!-- 한 줄 끝 -->
+
+        <tr>
+            <td>1</td>
+            <td>1학년</td>
+            <td><input type="radio" name="grande"></td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>2학년</td>
+            <td><input type="radio" name="grande"></td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>3학년</td>
+            <td><input type="radio" name="grade" id="grade4"></td>
+        </tr>
+    </table> <!-- 표 끝 -->
+</fieldset>
+
+<br>
+
+<fieldset>
+    <legend>좋아하는 음식 (복수 선택 가능)</legend> <!--레전드 태그는 필드셋의 제목을 정해준다.-->
+
+    <label><input type="checkbox"> 한식 </label><br>
+    <label><input type="checkbox"> 중식 </label><br>
+    <label><input type="checkbox"> 일식 </label><br>
+    <label><input type="checkbox"> 양식 </label><br>
+    <label><input type="checkbox"> 분식 </label><br>
+
+</fieldset>
+
+<br>
+
+<button type="submit">제출하기</button>
+    </form>
+</body>
+</html>

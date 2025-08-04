@@ -1,0 +1,16 @@
+[DB 데이터베이스]
+
+
+CREATE TABLE weather_forecast (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    base_date CHAR(8),
+    base_time CHAR(4),
+    nx INT,
+    ny INT,
+    category VARCHAR(10),
+    fcst_date CHAR(8),
+    fcst_time CHAR(4),
+    fcst_value VARCHAR(20),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+

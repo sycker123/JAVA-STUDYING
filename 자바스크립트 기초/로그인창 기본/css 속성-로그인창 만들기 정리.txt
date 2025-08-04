@@ -1,0 +1,37 @@
+css 로그인 속성 정리해보기
+
+무지개 색상: background: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet);
+background: linear-gradient(90deg, #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #8f00ff);
+
+바디에 무지개색상 부여하기 body {
+    background: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet);
+}
+
+css 로그인속성 정리하기
+
+
+body{}
+login-container{}
+login-container + html태그 부여 {}
+input[ ] {}
+input [ ] {}
+input [ ] :hover {}; -> 네놈이 마우스 올릴때.
+------------------------------------------------------------------------'
+ font-family:
+  display:
+ justify-content: 
+ align-items:
+ height:
+ margin:
+  background:
+padding:
+ border-radius:
+box-shadow:
+width:
+ text-align:
+margin-bottom:
+ width:
+ box-sizing:
+  border-radius:
+  border: 
+ cursor:pointer;

@@ -1,0 +1,36 @@
+리액트/ 깃허브 주소 불러오는법.
+
+
+1.vsc 터미널에서 "cd C:/users/내이름/Projects 이동.
+2. git clone + 깃허브 링크 복붙하기.
+3.리액트 스터디로 이동하기- > react study
+4. code .
+
+
+깃허브 링크 추가해서 리액트 부르기.
+
+1. cd react-study
+2. npm install
+3. npm start
+
+
+
+ 링크없이 리액트 사이트 부르기.
+
+1. npx create-react-app my-app
+2. cd my-app
+3. npm start
+
+
+-------------------------------------------------------------------------------
+logo.svg: CRA에서 돌아가는 로고 애니메이션
+
+App.test.js: 테스팅 관련 파일 (처음엔 안 씀)
+
+reportWebVitals.js: 성능 측정용 (실무에서도 거의 안 씀)
+
+1.setupTests.js: 테스트 설정 (처음엔 신경 안 써도 됨)
+ 처음 공부할 땐 (App.js랑 index.js)만 봐도 충분해.
+2. src위주로 보기.
+
+3.
